@@ -1,0 +1,165 @@
+# Ignore the entire GTA San Andreas development installation by default.
+*
+
+# ------------------------------------------------------------
+# Allow Git control files and project documentation
+# ------------------------------------------------------------
+
+!.gitignore
+!AGENTS.md
+!README.md
+
+# ------------------------------------------------------------
+# Dhaka mod source
+# ------------------------------------------------------------
+
+!modloader/
+modloader/*
+
+!modloader/Dhaka/
+!modloader/Dhaka/**
+
+# ------------------------------------------------------------
+# Project-created development tools
+# ------------------------------------------------------------
+
+!tools/
+!tools/**
+
+# ------------------------------------------------------------
+# Documentation
+# ------------------------------------------------------------
+
+!docs/
+!docs/**
+
+# ------------------------------------------------------------
+# Project configuration / templates
+# ------------------------------------------------------------
+
+!config/
+!config/**
+
+# ------------------------------------------------------------
+# Optional source directories
+# ------------------------------------------------------------
+
+!scripts/
+!scripts/**
+
+!src/
+!src/**
+
+# ------------------------------------------------------------
+# Never track temporary/build/generated files
+# These rules also apply inside allowed directories.
+# ------------------------------------------------------------
+
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+
+**/.DS_Store
+**/Thumbs.db
+**/desktop.ini
+
+**/*.log
+**/*.tmp
+**/*.temp
+**/*.bak
+**/*.old
+**/*.orig
+
+**/tmp/
+**/temp/
+**/cache/
+**/.cache/
+
+# Editor metadata
+**/.idea/
+**/.vscode/
+**/*.swp
+**/*.swo
+**/*~
+
+# Python environments
+**/.venv/
+**/venv/
+**/env/
+
+# Node dependencies, if tools are added later
+**/node_modules/
+
+# ------------------------------------------------------------
+# Runtime/debug output
+# ------------------------------------------------------------
+
+**/moonloader.log
+**/cleo.log
+**/modloader.log
+**/fastman92limitAdjuster.log
+
+**/*.dmp
+**/*.mdmp
+
+# Screenshots / recordings
+**/screenshots/
+**/*.bmp
+
+# ------------------------------------------------------------
+# Keep original/extracted Rockstar assets out of Git
+#
+# Modified project assets intentionally placed inside
+# modloader/Dhaka are allowed because that directory was
+# explicitly unignored above.
+# ------------------------------------------------------------
+
+/models/
+/audio/
+/anim/
+/data/
+/text/
+/movies/
+
+*.exe
+*.dll
+*.asi
+
+# GTA archives in the game root or elsewhere outside the
+# explicitly allowed Dhaka project directory
+/*.img
+/models/*.img
+
+# Save files
+/GTA San Andreas User Files/
+*.b
+
+# ------------------------------------------------------------
+# Downloaded modding tools / installers
+# ------------------------------------------------------------
+
+/cleo/
+/moonloader/
+/scripts/
+/plugins/
+
+# Restore project scripts if using the repository-level
+# scripts directory intentionally.
+!/scripts/
+!/scripts/**
+
+# ------------------------------------------------------------
+# Local-only working assets
+# ------------------------------------------------------------
+
+/reference/
+/extracted/
+/original-assets/
+/backups/
+/downloads/
+
+# ------------------------------------------------------------
+# Git internals must remain accessible
+# ------------------------------------------------------------
+
+!.git/
